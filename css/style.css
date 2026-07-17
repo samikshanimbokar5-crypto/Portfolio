@@ -520,3 +520,62 @@ width:100%;
 }
 
 }
+/* ================= SOCIAL BUTTONS ================= */
+
+.social-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:25px;
+    flex-wrap:wrap;
+}
+
+.github-btn,
+.linkedin-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:160px;
+    padding:12px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    color:#fff;
+    transition:background-color .3s;
+}
+
+.github-btn{
+    background:#24292e;
+}
+
+.github-btn:hover{
+    background:#000;
+}
+
+.linkedin-btn{
+    background:#0A66C2;
+}
+
+.linkedin-btn:hover{
+    background:#004182;
+}
+
+.github-btn i,
+.linkedin-btn i{
+    margin-right:8px;
+    font-size:18px;
+}
+
+@media(max-width:768px){
+
+    .social-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .github-btn,
+    .linkedin-btn{
+        width:220px;
+    }
+
+}
